@@ -7,8 +7,6 @@
 
 The complete solution for [node.js](http://nodejs.org) command-line interfaces.
 
-Read this in other languages: English | [简体中文](./Readme_zh-CN.md)
-
 - [Commander.js](#commanderjs)
   - [Installation](#installation)
   - [Declaring _program_ variable](#declaring-program-variable)
@@ -50,8 +48,6 @@ Read this in other languages: English | [简体中文](./Readme_zh-CN.md)
   - [Examples](#examples)
   - [Support](#support)
     - [Commander for enterprise](#commander-for-enterprise)
-
-For information about terms used in this document see: [terminology](./docs/terminology.md)
 
 ## Installation
 
