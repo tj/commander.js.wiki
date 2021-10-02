@@ -1,4 +1,4 @@
-**Note: This page is incomplete. Contribute by [adding information](https://github.com/tj/commander.js/wiki/Class%3A-Option/_edit).**
+> **Note: This page is incomplete. Contribute by [adding information](https://github.com/tj/commander.js/wiki/Class%3A-Option/_edit).**
 
 # `Option(flags[, description])`
 
