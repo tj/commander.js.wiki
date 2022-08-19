@@ -7,6 +7,6 @@ There is additional documentation in the [docs](https://github.com/tj/commander.
 - [Options taking varying numbers of option-arguments](https://github.com/tj/commander.js/blob/master/docs/options-taking-varying-arguments.md)
 - [Deprecated](https://github.com/tj/commander.js/blob/master/docs/deprecated.md)
 
-There are [code examples](https://github.com/tj/commander.js/tree/master/examples) which can be read online, and run by cloning the repo. Top online Javascript courses you can find on this [site](https://skillcombo.com/topic/javascript/)
+There are [code examples](https://github.com/tj/commander.js/tree/master/examples) which can be read online, and run by cloning the repo.
 
 Other pages in this wiki have been contributed by users.
